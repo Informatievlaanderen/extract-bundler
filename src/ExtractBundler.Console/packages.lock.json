@@ -82,11 +82,11 @@
       },
       "Datadog.Trace.Bundle": {
         "type": "Direct",
-        "requested": "[3.48.0, )",
-        "resolved": "3.48.0",
-        "contentHash": "wL8OJP9Jii4TgeTSigSOppzd7OUfnlGigYaCfBa3PaJ9WRk9giqmEuz32MubiGO8e0zwC/rYThuFG2XIsVQIrg==",
+        "requested": "[3.61.1, )",
+        "resolved": "3.61.1",
+        "contentHash": "MqZApRpMg2K0Og8iTLV9ifgFoRJAKOEj2S5AnlDurEcwAdjku4my6DqGg8aibKsvwxGVrdMjcmPyyv1qMfwnfg==",
         "dependencies": {
-          "Datadog.Trace": "3.48.0"
+          "Datadog.Trace": "3.61.1"
         }
       },
       "Destructurama.JsonNet": {
@@ -265,8 +265,8 @@
       },
       "Datadog.Trace": {
         "type": "Transitive",
-        "resolved": "3.48.0",
-        "contentHash": "2SGQTXM+t3E9BBNTylpXy0wQZD0h4c27gzICUtW402GpPPoh7VWhFw2f9BGBb7koazAr6OjCsjHhNp11gACmnQ=="
+        "resolved": "3.61.1",
+        "contentHash": "dC65tMqwckjGrmPyV9e9JJrwnlQ43mFJ0PazHOAKkXY/37OFoWZESxDkLqMkXEleaJQ0newQ+BZ4p+8cLKSMKA=="
       },
       "Microsoft.Bcl.AsyncInterfaces": {
         "type": "Transitive",
